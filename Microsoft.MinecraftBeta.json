@@ -4078,5 +4078,22 @@
                 "http://d2.xboxlive.com/4/d4b759b9-1e69-4cad-9e1c-5d2581c8c1d8/4fbf0c64-2569-4095-8c34-6124ce6fade7/1.26.7026.0.81ad494e-f701-4ffd-bb88-6d8a72f81822/Microsoft.MinecraftBeta_1.26.7026.0_neutral__8wekyb3d8bbwe_x.xvc"
             ]
         }
+    },
+    "1.27.20.0": {
+        "x1": {
+            "FileName": "Microsoft.MinecraftBeta_1.27.20.0_neutral__8wekyb3d8bbwe_x.xvc",
+            "FileSize": 2251046912,
+            "Hashes": {
+                "MD5": "69fb59a7b3672d2a487e410cfb33fc9c",
+                "SHA256": "8ddc804ce24f92832aed1488518d24377ecd1824fa2253f31093624d6b5b2342"
+            },
+            "VersionID": "1.27.20.0.ef7d41e2-360a-4b17-8c29-a1e929671566",
+            "DownloadURLs": [
+                "http://assets1.xboxlive.com/4/f89443c5-38e3-4ca5-8da5-0557ae660f9d/4fbf0c64-2569-4095-8c34-6124ce6fade7/1.27.20.0.5b794c74-abb8-4a63-9bee-3e3410cf3690/Microsoft.MinecraftBeta_1.27.20.0_neutral__8wekyb3d8bbwe_x.xvc",
+                "http://assets2.xboxlive.com/4/f89443c5-38e3-4ca5-8da5-0557ae660f9d/4fbf0c64-2569-4095-8c34-6124ce6fade7/1.27.20.0.5b794c74-abb8-4a63-9bee-3e3410cf3690/Microsoft.MinecraftBeta_1.27.20.0_neutral__8wekyb3d8bbwe_x.xvc",
+                "http://d1.xboxlive.com/4/f89443c5-38e3-4ca5-8da5-0557ae660f9d/4fbf0c64-2569-4095-8c34-6124ce6fade7/1.27.20.0.5b794c74-abb8-4a63-9bee-3e3410cf3690/Microsoft.MinecraftBeta_1.27.20.0_neutral__8wekyb3d8bbwe_x.xvc",
+                "http://d2.xboxlive.com/4/f89443c5-38e3-4ca5-8da5-0557ae660f9d/4fbf0c64-2569-4095-8c34-6124ce6fade7/1.27.20.0.5b794c74-abb8-4a63-9bee-3e3410cf3690/Microsoft.MinecraftBeta_1.27.20.0_neutral__8wekyb3d8bbwe_x.xvc"
+            ]
+        }
     }
 }
